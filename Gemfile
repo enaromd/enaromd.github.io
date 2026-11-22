@@ -16,4 +16,5 @@ gem "bulma-clean-theme"
 # If you have any plugins, put them here!
 group :jekyll_plugins do
   gem "jekyll-polyglot"
+  gem "jekyll-seo-tag"
 end
