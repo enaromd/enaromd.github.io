@@ -6,6 +6,17 @@ hide_hero: true
 permalink: certifications/
 lang: es
 
+# Social previews
+description: "Aquí se presenta una visión general de los cursos y especializaciones completados en bioestadística, optimización de bases de datos y analítica en salud."
+image:
+  path: "/assets/images/preview_certifcations.png"
+  alt: "Certificaciones"
+# This block communicates directly with the SEO plugin
+seo:
+  type: "article"
+  title: "Certificaciones" # Repeat title here
+  image: "/assets/images/preview_certifcations.png"
+
 splash_title: "Certificaciones"
 splash_text: "El desarrollo profesional continuo es fundamental para mantener el rigor analítico. \n\nAquí se presenta una visión general de los cursos y especializaciones completados en bioestadística, optimización de bases de datos y analítica en salud."
 splash_image: "/assets/images/splash-certifications.jpg"

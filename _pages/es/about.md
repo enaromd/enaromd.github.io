@@ -6,6 +6,17 @@ hide_hero: true
 permalink: about/
 lang: es
 
+# Social previews
+description: "Mi trabajo clínico refuerza una verdad sencilla: detrás de cada protocolo hay un rastro de datos, y detrás de cada dato hay una decisión médica de alta exigencia."
+image:
+  path: "/assets/images/preview_about.png"
+  alt: "Acerca de mi"
+# This block communicates directly with the SEO plugin
+seo:
+  type: "article"
+  title: "Acerca de mi" # Repeat title here
+  image: "/assets/images/preview_about.png"  
+
 about:
   title: "Fundamentando la integridad de los datos de salud en la práctica clínica"
   p1: "Mi trabajo clínico refuerza una verdad sencilla: detrás de cada protocolo hay un rastro de datos, y detrás de cada dato hay una decisión médica de alta exigencia. La analítica en salud sufre cuando el código se escribe sin comprender la atención al pie de la cama del paciente."

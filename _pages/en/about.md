@@ -6,6 +6,17 @@ hide_hero: true
 permalink: about/
 lang: en
 
+# Social previews
+description: "My clinical work reinforces a simple truth: behind every protocol is a data trail, and behind every data point is a high-stress medical decision."
+image:
+  path: "/assets/images/preview_about.png"
+  alt: "About me"
+# This block communicates directly with the SEO plugin
+seo:
+  type: "article"
+  title: "About me" # Repeat title here
+  image: "/assets/images/preview_about.png"  
+
 about:
   title: "Grounding Health Data Integrity in Clinical Practice"
   p1: "My clinical work reinforces a simple truth: behind every protocol is a data trail, and behind every data point is a high-stress medical decision. Healthcare analytics suffers when code is written without understanding bedside care."

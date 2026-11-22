@@ -6,6 +6,17 @@ hide_hero: false
 permalink: vcard/
 lang: es
 
+# Social previews
+description: "Cierro la brecha crítica entre los flujos de trabajo clínicos de primera línea y la bioestadística rigurosa con estructuras de Datos del Mundo Real para obtener resultados basados en evidencia."
+image:
+  path: "/assets/images/preview_index.png"
+  alt: "Enyel Rodríguez"
+# This block communicates directly with the SEO plugin
+seo:
+  type: "article"
+  title: "Enyel Rodríguez" # Repeat title here
+  image: "/assets/images/preview_index.png" 
+
 hero:
   bg_image: "/assets/images/hero-bg.png"
   title: "Más allá del estetoscopio:<br>Evidencia con Datos del Mundo Real"

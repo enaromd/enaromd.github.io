@@ -6,6 +6,17 @@ hide_hero: true
 permalink: projects/
 lang: es
 
+# Social previews
+description: "Aquí encontrarás proyectos de investigación aplicada que van desde la estratificación del riesgo cardiometabólico en encuestas nacionales hasta índices de triage personalizados para misiones médicas humanitarias."
+image:
+  path: "/assets/images/preview_projects.png"
+  alt: "Proyectos"
+# This block communicates directly with the SEO plugin
+seo:
+  type: "article"
+  title: "Proyectos" # Repeat title here
+  image: "/assets/images/preview_projects.png"  
+
 splash_title: "Proyectos"
 splash_text: "La analítica efectiva en salud requiere comprender tanto al paciente junto a la cama como al algoritmo en la tubería de datos. \n\nAquí encontrarás proyectos de investigación aplicada que van desde la estratificación del riesgo cardiometabólico en encuestas nacionales hasta índices de triage personalizados para misiones médicas humanitarias."
 splash_image: "/assets/images/splash-projects.jpg"

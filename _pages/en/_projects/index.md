@@ -6,6 +6,17 @@ hide_hero: true
 permalink: projects/
 lang: en
 
+# Social previews
+description: "Here, you will find applied research projects ranging from cardiometabolic risk stratification in national surveys to customized triage indices for humanitarian medical missions."
+image:
+  path: "/assets/images/preview_projects.png"
+  alt: "Projects"
+# This block communicates directly with the SEO plugin
+seo:
+  type: "article"
+  title: "Projects" # Repeat title here
+  image: "/assets/images/preview_projects.png"  
+
 splash_title: "Projects"
 splash_text: "Effective healthcare analytics requires understanding both the patient at the bedside and the algorithm in the pipeline. \n\nHere, you will find applied research projects ranging from cardiometabolic risk stratification in national surveys to customized triage indices for humanitarian medical missions."
 splash_image: "/assets/images/splash-projects.jpg"

@@ -6,6 +6,17 @@ hide_hero: true
 permalink: certifications/
 lang: en
 
+# Social previews
+description: "Here is an overview of completed coursework and specializations across biostatistics, database optimization, and healthcare analytics."
+image:
+  path: "/assets/images/preview_certifcations.png"
+  alt: "Certifications"
+# This block communicates directly with the SEO plugin
+seo:
+  type: "article"
+  title: "Certifications" # Repeat title here
+  image: "/assets/images/preview_certifcations.png"    
+
 splash_title: "Certifications"
 splash_text: "Continuous professional development is fundamental to maintaining analytical rigor. \n\nHere is an overview of completed coursework and specializations across biostatistics, database optimization, and healthcare analytics."
 splash_image: "/assets/images/splash-certifications.jpg"

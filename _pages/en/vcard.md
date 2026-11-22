@@ -6,6 +6,17 @@ hide_hero: false
 permalink: vcard/
 lang: en
 
+# Social previews
+description: "I bridge the critical gap between front-line clinical workflows and rigorous biostatistics into Real-World Data pipelines for evidence-based outcomes."
+image:
+  path: "/assets/images/preview_index.png"
+  alt: "Enyel Rodríguez"
+# This block communicates directly with the SEO plugin
+seo:
+  type: "article"
+  title: "Enyel Rodríguez" # Repeat title here
+  image: "/assets/images/preview_index.png"    
+
 hero:
   bg_image: "/assets/images/hero-bg.png"
   title: "Beyond the stethoscope:<br>Evidence with Real-World Data"
