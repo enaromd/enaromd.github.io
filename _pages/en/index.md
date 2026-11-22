@@ -8,8 +8,9 @@ lang: en
 
 # Social previews
 description: "I bridge the critical gap between front-line clinical workflows and rigorous biostatistics into Real-World Data pipelines for evidence-based outcomes."
-header:
-  teaser: "/assets/images/preview_index.png"
+image:
+  path: "/assets/images/preview_index.png"
+  alt: "Enyel Rodríguez home page"
 # This block communicates directly with the SEO plugin
 seo:
   type: "article"
