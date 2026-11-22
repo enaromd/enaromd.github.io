@@ -5,15 +5,6 @@ logo: "/assets/images/logo.png"
 hide_hero: true
 permalink: projects/
 lang: en
-# Social previews
-description: "I help transform clinical complexity into explanatory and predictive models that contribute to making strategic decisions."
-header:
-  teaser: "/assets/images/hero_preview.png"
-# This block communicates directly with the SEO plugin
-seo:
-  type: "article"
-  title: "Enyel Rodríguez" # Repeat title here
-  image: "/assets/images/hero_preview.png"   
 
 splash_title: "Projects"
 splash_text: "Effective healthcare analytics requires understanding both the patient at the bedside and the algorithm in the pipeline. \n\nHere, you will find applied research projects ranging from cardiometabolic risk stratification in national surveys to customized triage indices for humanitarian medical missions."
