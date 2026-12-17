@@ -72,7 +72,7 @@ sections:
         credentials_url: "https://www.coursera.org/account/accomplishments/specialization/PJX2HNZZYYJD"
       - title: "Introduction to Systematic Review and Meta-Analysis"
         issuer: "Johns Hopkins University"
-        image: "/assets/images/certification_meta-analysis.jpg"
+        image: "/assets/images/certification_meta-analysis.png"
         description: "Systematic reviews, meta-analysis, and bias assessment."
         credentials_url: "https://www.coursera.org/account/accomplishments/verify/PR8EM6PJTQ9F"
 
